@@ -180,7 +180,7 @@ void MyDetectorConstruction::ConstructCherenkov()
 
 void MyDetectorConstruction::ConstructScintillator()
 {
-    solidScintillator = new G4Box("solidScintillator", 5*cm/2, 5*cm/2, 1*cm/2);
+    solidScintillator = new G4Box("solidScintillator", 5*cm/2, 5*cm/2, 0.5*cm/2);
 
     logicScintillator = new G4LogicalVolume(solidScintillator, Scint, "logicalScintillator");
 
